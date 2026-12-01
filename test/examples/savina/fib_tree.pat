@@ -45,7 +45,7 @@ def fib(self: FibMb?): Unit {
 
 ## Launcher.
 def main(): Unit {
-    let task = buildTask(5) in
+    let task = buildTask(stringToInt(getArg("n"))) in
     let fibMb = new [FibMb] in
     spawn { fib(fibMb) };
     let self = new [FibMb] in

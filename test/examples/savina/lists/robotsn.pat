@@ -142,4 +142,4 @@ def main(n: Int): Unit {
     spawn { freeWarehouse(warehouse) }
 }
 
-main(3)
+main(stringToInt(getArg("robots")))

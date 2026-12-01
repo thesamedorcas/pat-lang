@@ -120,4 +120,4 @@ def main(numActors: Int, numRounds: Int): Unit {
   }
 }
 
-main(5, 1000)
+main(stringToInt(getArg("actors")), stringToInt(getArg("rounds")))

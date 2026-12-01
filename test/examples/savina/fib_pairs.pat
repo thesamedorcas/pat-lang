@@ -44,4 +44,4 @@ def mainFibActor(n: Int): Int {
             x
     }
 }
-print(intToString(mainFibActor(5)))
+print(intToString(mainFibActor(stringToInt(getArg("n")))))

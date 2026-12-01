@@ -141,9 +141,9 @@ def smoker_exit(self: SmokerMb?): Unit {
 def main(numSmokers : Int): Unit {
 
   let arbiterMb = new [ArbiterMb] in
-  spawn { arbiter(arbiterMb, 10) };
+  spawn { arbiter(arbiterMb, stringToInt(getArg("rounds"))) };
 
   arbiterMb ! Start(numSmokers)
 }
 
-main(5)
+main(stringToInt(getArg("smokers")))
