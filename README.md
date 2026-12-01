@@ -117,10 +117,13 @@ program typechecks and is interpreted by default.
 
 `-b <BENCHMARK>`, `--benchmark <BENCHMARK>`
 : Number of repetitions for benchmark runs.
-  Use `-1` (default) to disable benchmarking.
+  Use `-1` (default) to disable benchmarking. Implies `-t`.
 
 `--no-print`
 : Make the `print` primitive a no-op.
+
+`--no-sleep`
+: Make the `sleep` primitive a no-op.
 
 `--time-interpreter`
 : Print the interpreter's running time, in milliseconds, to stderr.
