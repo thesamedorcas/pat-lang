@@ -340,7 +340,7 @@ let apply_primitive runtime prim args =
       | [x] ->
         let duration = int_of_value x in
         if duration <= 0 then runtime_error "Primitive 'sleep' expects a positive integer duration";
-        Runtime.sleep runtime duration;
+        if not Settings.(get no_sleep) then Runtime.sleep runtime duration;
         unit_value
       | _ -> assert false
     end
